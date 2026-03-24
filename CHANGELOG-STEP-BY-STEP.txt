@@ -1,0 +1,44 @@
+UrbanPulse PHP Update - Search, Read Depth, Meter, and Author Columns
+
+What changed
+1. Home search icon now opens the search drop bar correctly.
+2. Sports cards keep proper spacing and padding in dark mode.
+3. Read more sections are now richer and longer across home, sports, and technology.
+4. Ripple Meter was added as a metered paywall demo.
+5. Author Columns were added and can filter stories by writer.
+
+How it works
+1. Home search icon
+- Click the search icon in home page header.
+- The dropdown search bar opens.
+- Type a keyword and click a result.
+- The page scrolls to the matched story and highlights it.
+
+2. Main search/filter tools
+- Use the Search stories field.
+- Use category and date filters.
+- The page hides stories that do not match.
+
+3. Read more / Read less
+- Every major story now has extra depth text.
+- Click Read more to open the long detail panel.
+- Click Read less to collapse it.
+
+4. Ripple Meter (metered paywall)
+- Some long-form story details are marked as premium.
+- You get 3 premium detail opens in this browser.
+- After the limit, the paywall modal appears.
+- You can go to subscription.php or use the 24-hour campus pass button.
+- The campus pass is stored only in the current browser.
+
+5. Author Columns
+- Click an author card in the Author Columns section.
+- The page automatically fills the search box with that author name.
+- Matching stories stay visible so the writer can be explored quickly.
+
+XAMPP steps
+1. Put the UrbanPulse_PHP folder inside htdocs.
+2. Start Apache and MySQL in XAMPP.
+3. Open http://localhost/UrbanPulse_PHP/home.php
+4. Keep your existing urbanpulse_db import and patch if you already imported them.
+5. Replace the old project folder with this updated one if needed.
